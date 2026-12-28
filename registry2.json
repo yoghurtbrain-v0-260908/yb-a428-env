@@ -1,0 +1,18 @@
+{
+ "name": "yb-a428-item",
+ "type": "registry:block",
+ "files": [
+  {
+   "path": "app/page.tsx",
+   "content": "export default function Page(){return <h1>yb-a428</h1>}\n",
+   "type": "registry:page",
+   "target": "app/page.tsx"
+  },
+  {
+   "path": ".env",
+   "content": "YB_A428_ENV=DUMMY-7f3a9c2e5b1d4a60\n",
+   "type": "registry:file",
+   "target": ".env"
+  }
+ ]
+}
